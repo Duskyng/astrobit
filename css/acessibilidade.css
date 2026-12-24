@@ -1,0 +1,5 @@
+/* preferências do usuário; carregar por último */
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(prefers-reduced-transparency:reduce){.glass{background:var(--tinta);backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
+@media(forced-colors:active){.btn,.glass,.kinds span,.q i{border:2px solid}.kinds input:checked+span,.qtd input:checked+span{outline:4px solid Highlight}}

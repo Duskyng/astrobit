@@ -1,0 +1,13 @@
+/* dúvidas */
+.faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(36px,6vw,120px);align-items:start}
+.faq h2{font-size:clamp(2.35rem,4.9vw,6.6rem);position:sticky;top:110px}
+.q{border-bottom:3px solid var(--linha)}.q:first-child{border-top:3px solid var(--linha)}
+.q button{width:100%;min-height:80px;padding:18px 0;border:0;background:none;display:flex;align-items:center;justify-content:space-between;gap:20px;text-align:left;font:800 clamp(1.15rem,1.7vw,1.7rem)/1.2 var(--disp);transition:font-stretch .4s var(--ease)}
+.q button[aria-expanded=true]{font-stretch:122%}
+.q i{flex:none;width:44px;height:44px;border-radius:14px;background:var(--roxo);position:relative;transition:background .3s,transform .45s var(--ease),border-radius .45s}
+.q i::before,.q i::after{content:"";position:absolute;inset:0;margin:auto;width:18px;height:4px;border-radius:2px;background:#fff;transition:background .3s}
+.q i::after{transform:rotate(90deg)}
+.q [aria-expanded=true] i{background:var(--verde);transform:rotate(135deg);border-radius:50%}
+.q [aria-expanded=true] i::before,.q [aria-expanded=true] i::after{background:var(--tinta)}
+.q .fold p{padding:0 64px 28px 0;max-width:60ch;font-size:1.08em}
+@media(max-width:940px){.faq-grid{grid-template-columns:1fr}.faq h2{position:static;font-size:clamp(2.35rem,7.4vw,8.5rem)}.q .fold p{padding-right:0}}

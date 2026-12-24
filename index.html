@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astrobit, agência digital em Maringá</title>
+<meta name="description" content="Site e e-mail com o nome da sua empresa, feitos em Maringá. Consulte seu domínio e calcule o valor na hora.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#C300D1">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Caprasimo&family=Onest:wght@100..900&display=swap">
+<link rel="stylesheet" href="css/tema.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/sobre.css">
+<link rel="stylesheet" href="css/processo.css">
+<link rel="stylesheet" href="css/calculadora.css">
+<link rel="stylesheet" href="css/depoimentos.css">
+<link rel="stylesheet" href="css/duvidas.css">
+<link rel="stylesheet" href="css/contato.css">
+<link rel="stylesheet" href="css/rodape.css">
+<link rel="stylesheet" href="css/acessibilidade.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav glass" id="nav">
+  <a class="logo" href="#inicio"><span class="sr">Astrobit, voltar ao início</span><span aria-hidden="true">astro<sup>bit</sup></span></a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links"><span class="bars" aria-hidden="true"></span>Menu</button>
+  <nav aria-label="Principal" id="links">
+    <ul>
+      <li><a href="#consulta">Domínio</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#processo">Processo</a></li>
+      <li><a href="#calculadora">Calculadora</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#duvidas">Dúvidas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+<section class="hero" id="inicio" aria-labelledby="h-inicio" tabindex="-1">
+  <canvas class="tiles" data-green aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <h1 id="h-inicio" data-clear><span class="l l1">Sua empresa</span> <span class="l l2">merece um</span> <span class="l l3"><span class="at">@</span> só dela.</span></h1>
+  </div>
+  <button class="pause" type="button" data-clear aria-pressed="false">Pausar animação</button>
+</section>
+
+<section class="consulta" id="consulta" aria-labelledby="h-consulta" tabindex="-1">
+  <div class="wrap consulta-grid">
+    <div>
+      <h2 id="h-consulta">Seu endereço está livre?</h2>
+      <p class="sub">Fazemos o site e o e-mail com o nome da sua empresa. Comece vendo se o endereço que você quer está disponível.</p>
+    </div>
+    <form class="search" id="busca" role="search" aria-label="Consultar domínio" novalidate>
+        <label for="dominio">Qual endereço você quer?</label>
+        <div class="row">
+          <input id="dominio" name="dominio" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="exemplo.com.br" aria-describedby="dica-dominio dominio-erro">
+          <button class="btn" type="submit">Consultar</button>
+        </div>
+        <p id="dica-dominio">Consulta sem cadastro. Ao criar o site com a gente, o domínio já vem incluído.</p>
+        <p class="err" id="dominio-erro"></p>
+        <p class="sr" id="dominio-status" role="status"></p>
+        <ul class="results" id="resultados" hidden></ul>
+      </form>
+  </div>
+  <div class="wrap">
+    <p class="swap"><span class="diga">Diga adeus a</span> <s>suaempresa2019@gmail.com</s> <span class="diga">e olá a</span> <span class="new">contato@<wbr><span id="eco">exemplo.com.br</span></span></p>
+  </div>
+</section>
+
+<section class="sobre" id="sobre" aria-labelledby="h-sobre" tabindex="-1">
+  <div class="wrap">
+    <h2 id="h-sobre">Sobre nós</h2>
+    <p class="ink" id="ink">A Astrobit nasce de mais de 8 anos de trabalho em TI, com infraestrutura, suporte técnico e administração de ambientes Windows e Linux. Quem cria o seu site também entende do servidor, do e-mail e da rede que o mantêm funcionando.</p>
+    <div class="facts">
+      <div><h3>Infraestrutura</h3><p>Experiência com servidores, redes, firewalls e hospedagem de sites e <span class="nb">e-mails.</span></p></div>
+      <div><h3>Desenvolvimento</h3><p>Formação na área, com conhecimentos em programação, bancos de dados e fundamentos de gestão.</p></div>
+      <div><h3>Suporte</h3><p>Manutenção de equipamentos, atendimento e resolução de problemas, direto com quem fez o trabalho.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="processo" id="processo" aria-labelledby="h-processo" tabindex="-1">
+  <div class="wrap">
+    <h2 id="h-processo">Do “oi” ao ar em 7 dias úteis</h2>
+    <p class="sub">O prazo começa quando você entrega textos, fotos e logotipo.</p>
+    <ol class="steps">
+      <li><img src="assets/processo-conversa.svg" alt="" width="120" height="80"><h3>Conversa</h3><p>Entendemos o que você vende, para quem e o que falta hoje.</p></li>
+      <li><img src="assets/processo-desenho.svg" alt="" width="120" height="80"><h3>Desenho</h3><p>Você vê a página inicial pronta e pede os ajustes.</p></li>
+      <li><img src="assets/processo-montagem.svg" alt="" width="120" height="80"><h3>Montagem</h3><p>Domínio, site e e-mail funcionando no computador e no celular.</p></li>
+      <li><img src="assets/processo-no-ar.svg" alt="" width="120" height="80"><h3>No ar</h3><p>Publicamos, ensinamos a usar e seguimos cuidando todo mês.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="calc" id="calculadora" aria-labelledby="h-calc" tabindex="-1">
+  <div class="wrap">
+    <h2 id="h-calc">Quanto custa?</h2>
+    <p class="sub">Comece pelo que você procura. As opções aparecem em seguida.</p>
+    <div class="calc-grid">
+      <form id="calc" aria-label="Calculadora de valores" autocomplete="off">
+        <fieldset>
+          <legend>O que você procura?</legend>
+          <div class="kinds porta">
+            <label><input type="radio" name="rumo" id="r-hosp" value="hosp"><span><b>Hospedagem</b>Site e <span class="nb">e-mail</span> no ar, com mensalidade</span></label>
+            <label><input type="radio" name="rumo" id="r-dev" value="dev"><span><b>Desenvolvimento</b>Criar algo novo, com pagamento único</span></label>
+          </div>
+        </fieldset>
+
+        <div class="fold" id="f-hosp"><div>
+          <fieldset>
+            <legend>O que vamos hospedar?</legend>
+            <p>Marque um ou os dois.</p>
+            <div class="kinds">
+            <label><input type="checkbox" id="h-site" value="site"><span><b>Site</b>Simples, loja ou aplicação</span></label>
+            <label><input type="checkbox" id="h-email" value="email"><span><b>E-mail</b>Seu nome depois do @</span></label>
+            </div>
+          </fieldset>
+          <div class="fold" id="f-tipo"><div>
+            <fieldset><legend>Que tipo de site?</legend>
+            <div class="kinds">
+            <label><input type="radio" name="tipo" id="s-simples" value="simples" checked><span><b>Site simples</b>Apresenta a empresa e os serviços</span></label>
+            <label><input type="radio" name="tipo" id="s-pesado" value="pesado"><span><b>Loja ou aplicação web</b>O valor varia com o consumo do servidor</span></label>
+            </div></fieldset>
+          </div></div>
+          <div class="fold" id="f-qtd"><div>
+            <fieldset><legend>Quantas contas de e-mail?</legend>
+            <div class="qtd">
+              <label><input type="radio" name="qtd" id="m-3" value="3" checked><span>3</span></label>
+              <label><input type="radio" name="qtd" id="m-5" value="5"><span>5</span></label>
+              <label><input type="radio" name="qtd" id="m-10" value="10"><span>10</span></label>
+              <label><input type="radio" name="qtd" id="m-mais" value="11" aria-label="Mais de 10"><span aria-hidden="true">10+</span></label>
+            </div>
+            </fieldset>
+          </div></div>
+          <div class="fold" id="f-dom"><div>
+            <fieldset><legend>Já tem um domínio?</legend>
+            <div class="kinds uma">
+            <label><input type="checkbox" id="h-dom" value="dominio"><span><b>Ainda não tenho</b>Registramos para você por R$ 40 ao ano</span></label>
+            </div></fieldset>
+          </div></div>
+          <div class="fold" id="f-migra"><div>
+            <fieldset><legend>Já está no ar em outro lugar?</legend>
+            <div class="kinds uma">
+            <label><input type="checkbox" id="h-migra" value="migra"><span><b>Quero migrar</b>Pagamento único, sob orçamento</span></label>
+            </div></fieldset>
+          </div></div>
+        </div></div>
+
+        <div class="fold" id="f-dev"><div>
+          <fieldset>
+            <legend>O que vamos desenvolver?</legend>
+            <div class="kinds tres">
+            <label><input type="radio" name="dev" id="d-site" value="Site"><span><b>Site</b>Para apresentar a empresa</span></label>
+            <label><input type="radio" name="dev" id="d-app" value="Aplicativo"><span><b>Aplicativo</b>Feito para a sua operação</span></label>
+            <label><input type="radio" name="dev" id="d-loja" value="Loja virtual"><span><b>Loja virtual</b>Catálogo, pagamento e frete</span></label>
+            </div>
+          </fieldset>
+          <div class="fold" id="f-pag"><div>
+            <fieldset><legend>De que tamanho?</legend>
+            <div class="kinds">
+            <label><input type="radio" name="pag" id="p-1" value="1"><span><b>Uma página</b>Tudo em uma rolagem só</span></label>
+            <label><input type="radio" name="pag" id="p-mais" value="mais"><span><b>Mais de uma</b>Serviços, equipe, blog e o que precisar</span></label>
+            </div></fieldset>
+            <div class="fold" id="f-num"><div>
+              <div class="range"><label for="paginas">Quantas páginas?</label><output id="o-pag" for="paginas">2</output>
+              <input type="range" id="paginas" min="2" max="11" value="2"></div>
+            </div></div>
+          </div></div>
+        </div></div>
+      </form>
+      <div class="total" id="total">
+        <h3 id="t-nome">Sua estimativa</h3>
+        <p class="mes" id="valores" hidden><span class="rs">R$</span><span id="v-mes">0</span><span class="per" id="per"> por mês</span></p>
+        <p class="orc" id="orc" hidden>Sob orçamento</p>
+        <ul id="inclui"></ul>
+        <p class="obs" id="obs"></p>
+        <a class="btn" id="levar" href="#contato" hidden>Levar para o contato</a>
+      </div>
+      <p class="sr" id="calc-status" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section class="depo" id="depoimentos" aria-labelledby="h-depo" tabindex="-1">
+  <canvas class="tiles" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="depo-top">
+      <h2 id="h-depo">O que dizem</h2>
+    </div>
+    <p class="aviso">Textos de exemplo para o protótipo. Entram depoimentos reais antes da publicação.</p>
+  </div>
+  <div class="wrap palco">
+  <div class="rail" id="rail" role="region" aria-label="Depoimentos de exemplo" tabindex="0">
+    <ul>
+      <li class="glass"><blockquote>“O cliente parou de perguntar se o <span class="nb">e-mail</span> era golpe.”</blockquote><p><b>Nome do cliente</b>Clínica, exemplo</p></li>
+      <li class="glass"><blockquote>“Achei que ia precisar entender de site. Precisei mandar as fotos.”</blockquote><p><b>Nome do cliente</b>Padaria, exemplo</p></li>
+      <li class="glass"><blockquote>“Liguei com um problema e quem atendeu já sabia qual era o meu site.”</blockquote><p><b>Nome do cliente</b>Oficina, exemplo</p></li>
+      <li class="glass"><blockquote>“O orçamento agora sai com o nome da empresa.”</blockquote><p><b>Nome do cliente</b>Construtora, exemplo</p></li>
+    </ul>
+  </div>
+  <div class="arrows"><button type="button" id="ant" aria-label="Depoimento anterior"><img src="assets/seta-anterior.svg" alt="" width="26" height="26"></button><button type="button" id="prox" aria-label="Próximo depoimento"><img src="assets/seta-proxima.svg" alt="" width="26" height="26"></button></div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas" aria-labelledby="h-faq" tabindex="-1">
+  <div class="wrap faq-grid">
+    <h2 id="h-faq">Pode perguntar</h2>
+    <div class="acc" id="acc">
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r1" id="q1">Já tenho Instagram. Preciso de site?<i aria-hidden="true"></i></button></h3><div class="fold" id="r1" role="region" aria-labelledby="q1"><div><p>O Instagram fala com quem já segue você. O site ajuda quem está procurando o seu serviço no Google e ainda não conhece a empresa.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r2" id="q2">Meu Gmail funciona. Por que trocar?<i aria-hidden="true"></i></button></h3><div class="fold" id="r2" role="region" aria-labelledby="q2"><div><p>Funciona, mas a conta pode sair junto com o funcionário que a criou. No domínio próprio, todas as caixas são da empresa, e você decide quem acessa.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r6" id="q6">Já tenho site. Posso só trocar de hospedagem?<i aria-hidden="true"></i></button></h3><div class="fold" id="r6" role="region" aria-labelledby="q6"><div><p>Pode. Trazemos o site e os e-mails para a nossa hospedagem e combinamos com você o horário da troca. A migração é orçada à parte, conforme o tamanho.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r3" id="q3">O domínio está incluído?<i aria-hidden="true"></i></button></h3><div class="fold" id="r3" role="region" aria-labelledby="q3"><div><p>Em todo site novo, sim. Registramos o domínio em nome da sua empresa, e o primeiro ano já está no valor. Se você já tem site, continua com o domínio que usa hoje, e nós só o ligamos à nova hospedagem. Se quer só o e-mail e ainda não tem domínio, registramos por R$ 40 ao ano.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r4" id="q4">Tem fidelidade?<i aria-hidden="true"></i></button></h3><div class="fold" id="r4" role="region" aria-labelledby="q4"><div><p>Não. Para sair, avise com 30 dias. O domínio e os seus dados continuam sendo seus.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r5" id="q5">Por que loja e aplicativo não têm preço aqui?<i aria-hidden="true"></i></button></h3><div class="fold" id="r5" role="region" aria-labelledby="q5"><div><p>Porque o trabalho depende de integrações, quantidade de produtos e regras do seu negócio. A hospedagem também varia, já que o consumo do servidor é maior. Conversamos primeiro e enviamos uma proposta por escrito.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato" aria-labelledby="h-contato" tabindex="-1">
+  <div class="wrap contato-grid">
+    <div>
+      <h2 id="h-contato">Bora tirar do Gmail?</h2>
+      <p class="lead">Conte o que você precisa. A primeira resposta chega em até 4 horas úteis.</p>
+      <dl>
+        <div><dt>WhatsApp</dt><dd>(44) 0000-0000</dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:contato@astrobit.com.br">contato@astrobit.com.br</a></dd></div>
+        <div><dt>Onde</dt><dd>Maringá, Paraná</dd></div>
+      </dl>
+    </div>
+    <form id="form" novalidate aria-label="Contato">
+      <p class="req">Todos os campos são obrigatórios.</p>
+      <div class="f"><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required aria-describedby="e-nome"><p class="err" id="e-nome"></p></div>
+      <div class="f"><label for="empresa">Empresa</label><input id="empresa" name="empresa" autocomplete="organization" required aria-describedby="e-empresa"><p class="err" id="e-empresa"></p></div>
+      <div class="f"><label for="retorno">WhatsApp ou e-mail</label><input id="retorno" name="retorno" required aria-describedby="e-retorno"><p class="err" id="e-retorno"></p></div>
+      <div class="f"><label for="mensagem">O que você precisa?</label><textarea id="mensagem" name="mensagem" rows="4" required aria-describedby="e-mensagem"></textarea><p class="err" id="e-mensagem"></p></div>
+      <button class="btn dark" type="submit">Enviar por e-mail</button>
+      <div class="pronto" id="pronto" tabindex="-1" hidden>
+        <h3>Falta só confirmar no seu e-mail</h3>
+        <p>Abrimos seu programa de e-mail com a mensagem pronta. Se ele não abriu, copie o texto e envie para <b class="nb">contato@astrobit.com.br</b>.</p>
+        <pre id="texto"></pre>
+        <button class="btn" type="button" id="copiar">Copiar mensagem</button><span role="status" id="copiado"></span>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">astro<sup>bit</sup></p>
+    <p>Astrobit, agência digital em Maringá.</p>
+    <a href="#inicio">Voltar ao início</a>
+  </div>
+</footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="lentes"></defs></svg>
+<script src="scripts/utilitarios.js"></script>
+<script src="scripts/hero.js"></script>
+<script src="scripts/vidro.js"></script>
+<script src="scripts/navegacao.js"></script>
+<script src="scripts/dominio.js"></script>
+<script src="scripts/calculadora.js"></script>
+<script src="scripts/depoimentos.js"></script>
+<script src="scripts/duvidas.js"></script>
+<script src="scripts/contato.js"></script>
+</body>
+</html>

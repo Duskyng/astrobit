@@ -1,0 +1,5 @@
+/* rodapé */
+footer{background:var(--tinta);color:#fff;padding:clamp(28px,4vw,60px) 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
+footer .big{font:900 clamp(2rem,6vw,6rem)/1 var(--disp);font-stretch:150%;margin-right:auto;white-space:nowrap}
+footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}

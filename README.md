@@ -1,1 +1,32 @@
-# astrobit
+# Astrobit
+
+Landing page da Astrobit, agência digital em Maringá. HTML, CSS e JavaScript puros, sem etapa de build: abra `index.html` no navegador.
+
+## Estrutura
+
+```
+index.html      conteúdo da página
+css/            tema.css (cores e modo noturno), base.css e um arquivo por seção
+scripts/        utilitarios.js (carregar primeiro) e um arquivo por função
+assets/         ícones e ilustrações em SVG
+```
+
+A ordem dos arquivos em `index.html` importa: `tema.css` e `base.css` vêm primeiro e `acessibilidade.css` por último.
+
+## Onde mudar
+
+| O quê | Onde |
+|---|---|
+| Preços | início de `scripts/calculadora.js` (o valor do domínio também aparece em `index.html`) |
+| Cores | `css/tema.css` |
+| E-mail de contato | `index.html` e `scripts/contato.js` |
+| Textos, telefone e depoimentos | `index.html` |
+
+## Pendências antes de publicar
+
+- Trocar o telefone fictício e os depoimentos de exemplo.
+- Registrar o domínio e criar a caixa `contato@astrobit.com.br`.
+- Trocar o envio por `mailto:` por envio direto pelo servidor.
+- Publicar a política de privacidade.
+
+A consulta de domínio usa os serviços RDAP públicos do Registro.br e da Verisign. As fontes vêm do Google Fonts.

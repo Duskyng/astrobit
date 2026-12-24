@@ -1,0 +1,9 @@
+/* 60% claro (--claro) / 30% magenta (--mag) / 10% roxos escuros + verde (--verde)
+   Verde nunca é cor de texto sobre fundo claro ou magenta (WCAG 1,8 e 2,5). */
+:root{color-scheme:light;--bg:#F2F5F0;--fg:#0E0B14;--card:#fff;--linha:#231833;--suave:#5f5570;--lido:#675d78;--realce:#C300D1;--botao:#0E0B14;--botao-t:#fff;--noite:0;
+--mag:#C300D1;--verde:#5BD100;--tinta:#0E0B14;--roxo:#231833;--claro:#F2F5F0;--branco:#fff;
+--disp:"Anybody","Arial Black",sans-serif;--fun:"Caprasimo","Cooper Black",serif;--txt:"Onest",system-ui,sans-serif;
+--gut:clamp(20px,5vw,96px);--sec:clamp(88px,12vw,176px);--ease:cubic-bezier(.2,.8,.2,1)}
+/* modo noturno: segue o aparelho; data-theme no <html> força um dos dois */
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0E0B14;--fg:#F2F5F0;--card:#231833;--linha:#B3AABF;--suave:#B3AABF;--lido:#A399B0;--realce:#5BD100;--botao:#F2F5F0;--botao-t:#0E0B14;--noite:1}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0E0B14;--fg:#F2F5F0;--card:#231833;--linha:#B3AABF;--suave:#B3AABF;--lido:#A399B0;--realce:#5BD100;--botao:#F2F5F0;--botao-t:#0E0B14;--noite:1}
