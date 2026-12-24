@@ -24,6 +24,7 @@ A ordem dos arquivos em `index.html` importa: `tema.css` e `base.css` vêm prime
 
 ## Pendências antes de publicar
 
+- Remover `<meta name="robots" content="noindex">` de `index.html`, que impede o Google de listar a página.
 - Trocar o telefone fictício e os depoimentos de exemplo.
 - Registrar o domínio e criar a caixa `contato@astrobit.com.br`.
 - Trocar o envio por `mailto:` por envio direto pelo servidor.
