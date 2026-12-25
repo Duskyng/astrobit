@@ -3,7 +3,7 @@
 .faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,6vw,96px);align-items:start}
 .faq h2{position:sticky;top:120px}
 .q{border-bottom:1px solid var(--fio)}.q:first-child{border-top:1px solid var(--fio)}
-.q button{width:100%;min-height:68px;padding:16px 4px;border:0;background:none;display:flex;align-items:center;justify-content:space-between;gap:20px;text-align:left;font:600 1.125rem/1.4 var(--txt)}
+.q button{width:100%;min-height:58px;padding:12px 4px;border:0;background:none;display:flex;align-items:center;justify-content:space-between;gap:20px;text-align:left;font:600 1.125rem/1.4 var(--txt)}
 .q i{flex:none;width:11px;height:11px;margin:0 8px 4px 0;border:solid var(--realce);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .3s var(--ease),margin .3s}
 .q [aria-expanded=true] i{transform:rotate(225deg);margin-bottom:-6px}
 .q .fold p{padding:0 48px 24px 4px;max-width:62ch;color:var(--suave)}

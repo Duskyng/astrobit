@@ -1,8 +1,8 @@
 /* topo: título à esquerda, explicação e ação à direita */
-.hero{padding-block:clamp(64px,9vw,120px);min-height:clamp(480px,78svh,860px);display:grid;align-items:center}
+.hero{margin-top:-72px;padding-block:calc(72px + clamp(36px,5vw,72px)) clamp(48px,6vw,88px);min-height:clamp(430px,68svh,720px);display:grid;align-items:center}
 .hero-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,6vw,112px);align-items:end}
 h1{font-size:clamp(2.3rem,1.45rem + 3vw,3.75rem);font-weight:600;line-height:1.1;letter-spacing:-.025em}
-.hero p{font-size:1.15em;line-height:1.55;max-width:40ch;text-wrap:pretty}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-@media(max-width:860px){.hero{min-height:min(600px,82svh)}.hero-in{grid-template-columns:1fr}}
+.hero p{font-size:1.1em;line-height:1.55;max-width:40ch;text-wrap:pretty}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media(max-width:860px){.hero{min-height:0}.hero-in{grid-template-columns:1fr}}
 @media(max-width:480px){.ctas .btn{flex:1 1 100%}}

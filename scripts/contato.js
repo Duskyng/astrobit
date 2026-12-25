@@ -1,6 +1,6 @@
 {
 /* ---------- contato ---------- */
-const form=$('#form'),msgs={nome:'Escreva seu nome.',empresa:'Escreva o nome da empresa.',retorno:'Digite um telefone com DDD ou um e-mail completo.',mensagem:'Conte em uma frase o que você precisa.'};
+const form=$('#form'),msgs={nome:'Escreva seu nome.',empresa:'Escreva o nome da empresa.',retorno:'Digite um telefone com DDD ou um e-mail completo.',mensagem:'Descreva em uma frase o que você precisa.'};
 const valido=c=>c.id==='retorno'?/^\S+@\S+\.\S+$/.test(c.value.trim())||c.value.replace(/\D/g,'').length>=10:!!c.value.trim();
 const checa=c=>{const ok=valido(c);c.setAttribute('aria-invalid',!ok);$('#e-'+c.id).textContent=ok?'':msgs[c.id];return ok};
 const campos=Object.keys(msgs).map(i=>document.getElementById(i));

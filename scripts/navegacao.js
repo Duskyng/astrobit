@@ -21,6 +21,6 @@ const vista=document.createElement('span');vista.setAttribute('aria-hidden','tru
 const pal=frase.split(' ').map(p=>{const s=document.createElement('span');s.textContent=p;vista.append(s,' ');return s});
 ink.append(lida,vista);
 const tinge=()=>{const r=ink.getBoundingClientRect(),p=(innerHeight*.88-r.top)/(r.height+innerHeight*.3);pal.forEach((s,i)=>s.classList.toggle('on',calmo.matches||p>i/pal.length))};
-let fila=0;const rola=()=>{if(!fila)fila=requestAnimationFrame(()=>{fila=0;marca();tinge()})};
+let fila=0;const nav=$('#nav'),rola=()=>{if(!fila)fila=requestAnimationFrame(()=>{fila=0;nav.classList.toggle('topo',scrollY<8);marca();tinge()})};
 addEventListener('scroll',rola,{passive:true});addEventListener('resize',rola);rola();
 }

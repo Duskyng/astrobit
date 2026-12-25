@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Astrobit, agência digital em Maringá</title>
-<meta name="description" content="Site e e-mail com o nome da sua empresa, feitos em Maringá. Consulte seu domínio e veja os planos.">
+<meta name="description" content="Site e e-mail com o nome da sua empresa, feitos em Maringá. Consulte seu domínio e conheça os planos.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#231833">
 <!-- protótipo: remover a linha abaixo no lançamento -->
@@ -32,24 +32,21 @@
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="nav" id="nav">
+<header class="nav topo" id="nav">
   <div class="wrap nav-in">
     <a class="logo" href="#inicio"><span class="sr">Astrobit, voltar ao início</span><span aria-hidden="true">astro<sup>bit</sup></span></a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
     <nav aria-label="Principal" id="links">
       <ul>
         <li><a href="#consulta"><span>Domínio</span></a></li>
         <li><a href="#sobre"><span>Sobre</span></a></li>
-        <li><a href="#processo"><span>Como funciona</span></a></li>
+        <li><a href="#processo"><span>Etapas</span></a></li>
         <li><a href="#planos"><span>Planos</span></a></li>
         <li><a href="#depoimentos"><span>Depoimentos</span></a></li>
         <li><a href="#duvidas"><span>Dúvidas</span></a></li>
         <li><a href="#contato"><span>Contato</span></a></li>
       </ul>
     </nav>
-    <div class="acoes">
-      <button class="tema" id="tema" type="button" aria-pressed="false" aria-label="Modo noturno" title="Modo noturno"><svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/></svg><svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg></button>
-      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
-    </div>
   </div>
 </header>
 
@@ -58,10 +55,10 @@
 <section class="hero campo escuro" id="inicio" aria-labelledby="h-inicio" tabindex="-1">
   <canvas aria-hidden="true"></canvas>
   <div class="wrap hero-in">
-    <h1 id="h-inicio">O site e o <span class="nb">e-mail</span> da sua empresa, feitos e cuidados em Maringá</h1>
+    <h1 id="h-inicio">Sua empresa merece um @ só dela.</h1>
     <div>
-      <p>Criamos o seu site, registramos o endereço e mantemos tudo no ar. Você não precisa entender de tecnologia.</p>
-      <div class="ctas"><a class="btn" href="#planos">Ver planos e valores</a><a class="btn contorno" href="#contato">Falar com a gente</a></div>
+      <p>Desenvolvimento de sites, registro de domínio e <span class="nb">e-mail</span> profissional para empresas de Maringá.</p>
+      <div class="ctas"><a class="btn" href="#planos">Ver planos</a><a class="btn contorno" href="#contato">Solicitar orçamento</a></div>
     </div>
   </div>
 </section>
@@ -69,16 +66,16 @@
 <section class="consulta" id="consulta" aria-labelledby="h-consulta" tabindex="-1">
   <div class="wrap consulta-grid">
     <div>
-      <h2 id="h-consulta">Seu endereço está livre?</h2>
-      <p class="sub">O endereço, ou domínio, é o nome que as pessoas digitam para achar o seu site. Veja se o que você quer está disponível.</p>
+      <h2 id="h-consulta">Verifique o domínio da sua empresa</h2>
+      <p class="sub">Domínio é o endereço do site e do <span class="nb">e-mail</span>, como exemplo.com.br. Cada nome só pode ser registrado uma vez.</p>
     </div>
     <form class="search" id="busca" role="search" aria-label="Consultar domínio" novalidate>
-        <label for="dominio">Qual endereço você quer?</label>
+        <label for="dominio">Domínio desejado</label>
         <div class="row">
           <input id="dominio" name="dominio" type="text" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="exemplo.com.br" aria-describedby="dica-dominio dominio-erro">
           <button class="btn" type="submit">Consultar</button>
         </div>
-        <p id="dica-dominio">Consulta sem cadastro. Ao criar o site com a gente, o domínio já vem incluído.</p>
+        <p id="dica-dominio">Os planos de desenvolvimento incluem o registro no primeiro ano.</p>
         <p class="err" id="dominio-erro"></p>
         <p class="sr" id="dominio-status" role="status"></p>
         <ul class="results" id="resultados" hidden></ul>
@@ -91,12 +88,12 @@
 
 <section class="sobre" id="sobre" aria-labelledby="h-sobre" tabindex="-1">
   <div class="wrap">
-    <h2 id="h-sobre">Sobre nós</h2>
-    <p class="ink" id="ink">A Astrobit nasce de mais de 8 anos de trabalho em TI, com infraestrutura, suporte técnico e administração de ambientes Windows e Linux. Quem cria o seu site também entende do servidor, do e-mail e da rede que o mantêm funcionando.</p>
+    <h2 id="h-sobre">Sobre a Astrobit</h2>
+    <p class="ink" id="ink">A Astrobit reúne mais de 8 anos de experiência em TI, com infraestrutura, suporte técnico e administração de servidores Windows e Linux. O mesmo profissional que desenvolve o site cuida do servidor onde ele fica hospedado.</p>
     <div class="facts">
-      <div><h3>Infraestrutura</h3><p>Experiência com servidores, redes, firewalls e hospedagem de sites e <span class="nb">e-mails.</span></p></div>
-      <div><h3>Desenvolvimento</h3><p>Formação na área, com conhecimentos em programação, bancos de dados e fundamentos de gestão.</p></div>
-      <div><h3>Suporte</h3><p>Manutenção de equipamentos, atendimento e resolução de problemas, direto com quem fez o trabalho.</p></div>
+      <div><h3>Infraestrutura</h3><p>Servidores, redes, firewalls e hospedagem de sites e <span class="nb">e-mails.</span></p></div>
+      <div><h3>Desenvolvimento</h3><p>Formação na área, com experiência em programação e bancos de dados.</p></div>
+      <div><h3>Suporte</h3><p>Atendimento técnico feito por quem executou o projeto.</p></div>
     </div>
   </div>
 </section>
@@ -104,14 +101,14 @@
 <section class="processo" id="processo" aria-labelledby="h-processo" tabindex="-1">
   <div class="wrap processo-grid">
     <div>
-      <h2 id="h-processo">Como funciona, da conversa ao site no ar</h2>
-      <p class="sub">Um site de uma página fica pronto em 7 dias úteis, contados a partir da entrega dos textos, das fotos e do logotipo.</p>
+      <h2 id="h-processo">Etapas do projeto</h2>
+      <p class="sub">Sites de uma página são entregues em 7 dias úteis, contados do recebimento de textos, fotos e logotipo.</p>
     </div>
     <ol class="steps">
-      <li><span class="num" aria-hidden="true">1</span><div><h3>Conversa</h3><p>Entendemos o que você vende, para quem e o que falta hoje.</p></div></li>
-      <li><span class="num" aria-hidden="true">2</span><div><h3>Desenho</h3><p>Você vê a página inicial pronta e pede os ajustes.</p></div></li>
-      <li><span class="num" aria-hidden="true">3</span><div><h3>Montagem</h3><p>Colocamos domínio, site e e-mail para funcionar no computador e no celular.</p></div></li>
-      <li><span class="num" aria-hidden="true">4</span><div><h3>No ar</h3><p>Publicamos, ensinamos a usar e seguimos cuidando todo mês.</p></div></li>
+      <li><span class="num" aria-hidden="true">1</span><div><h3>Levantamento</h3><p>Reunião para definir o objetivo do site, o público e o conteúdo de cada página.</p></div></li>
+      <li><span class="num" aria-hidden="true">2</span><div><h3>Design</h3><p>Apresentação da página inicial para sua aprovação, com os ajustes necessários.</p></div></li>
+      <li><span class="num" aria-hidden="true">3</span><div><h3>Desenvolvimento</h3><p>Construção das páginas e configuração do domínio e do <span class="nb">e-mail</span>.</p></div></li>
+      <li><span class="num" aria-hidden="true">4</span><div><h3>Publicação</h3><p>O site entra no ar, você recebe as orientações de uso e a manutenção passa a ser mensal.</p></div></li>
     </ol>
   </div>
 </section>
@@ -120,96 +117,86 @@
   <div class="wrap">
     <div class="planos-topo">
       <h2 id="h-planos">Planos e valores</h2>
-      <p class="sub">Criar o site é um pagamento único. A hospedagem é a mensalidade que mantém o site e o <span class="nb">e-mail</span> funcionando.</p>
+      <p class="sub">O desenvolvimento é cobrado uma única vez. A hospedagem é mensal.</p>
       <div class="tabs" role="tablist" aria-label="Tipo de serviço">
-        <button type="button" role="tab" id="aba-criar" aria-controls="p-criar" aria-selected="true">Criar um site</button>
+        <button type="button" role="tab" id="aba-criar" aria-controls="p-criar" aria-selected="true">Desenvolvimento</button>
         <button type="button" role="tab" id="aba-host" aria-controls="p-host" aria-selected="false" tabindex="-1">Hospedagem</button>
       </div>
     </div>
+    <div class="paineis">
     <div role="tabpanel" id="p-criar" aria-labelledby="aba-criar">
-      <ul class="cartoes" style="--n:4">
+      <ul class="cartoes">
         <li class="plano">
-          <h3>Uma página</h3>
-          <p class="para">Para começar a aparecer na internet, com tudo em uma página só.</p>
-          <p class="preco"><small>R$</small><span class="valor">490</span></p>
+          <h3>Start</h3>
+          <p class="tam">Site de uma página</p>
+          <p class="para">Apresentação da empresa, serviços e contato em uma única página.</p>
+          <p class="preco"><small>R$</small>490</p>
           <p class="per">pagamento único</p>
-          <a class="btn" href="#contato" data-pedido="Quero um site de uma página: R$&nbsp;490, pagamento único.">Quero este<span class="sr">: Uma página</span></a>
-          <ul class="lista"><li>Domínio incluído no primeiro ano</li><li>Adaptado a celular e computador</li><li>Publicação incluída</li></ul>
+          <a class="btn" href="#contato" data-pedido="Plano Start (site de uma página): R$&nbsp;490, pagamento único.">Contratar<span class="sr"> plano Start</span></a>
         </li>
         <li class="plano rec escuro">
-          <h3>Até 3 páginas</h3><span class="selo">Recomendado</span>
-          <p class="para">Para separar a apresentação, os serviços e o contato.</p>
-          <p class="preco"><small>R$</small><span class="valor">890</span></p>
+          <h3>Decolagem</h3><span class="selo">Recomendado</span>
+          <p class="tam">Site de até 3 páginas</p>
+          <p class="para">Páginas separadas para a empresa, os serviços e o contato.</p>
+          <p class="preco"><small>R$</small>890</p>
           <p class="per">pagamento único</p>
-          <a class="btn" href="#contato" data-pedido="Quero um site de até 3 páginas: R$&nbsp;890, pagamento único.">Quero este<span class="sr">: Até 3 páginas</span></a>
-          <ul class="lista"><li>Domínio incluído no primeiro ano</li><li>Adaptado a celular e computador</li><li>Publicação incluída</li></ul>
+          <a class="btn" href="#contato" data-pedido="Plano Decolagem (site de até 3 páginas): R$&nbsp;890, pagamento único.">Contratar<span class="sr"> plano Decolagem</span></a>
         </li>
         <li class="plano">
-          <h3>Até 5 páginas</h3>
-          <p class="para">Para quem também quer mostrar a equipe e as fotos do espaço.</p>
-          <p class="preco"><small>R$</small><span class="valor">1.290</span></p>
+          <h3>Órbita</h3>
+          <p class="tam">Site de até 5 páginas</p>
+          <p class="para">Inclui espaço para equipe, galeria de fotos ou localização.</p>
+          <p class="preco"><small>R$</small>1.290</p>
           <p class="per">pagamento único</p>
-          <a class="btn" href="#contato" data-pedido="Quero um site de até 5 páginas: R$&nbsp;1.290, pagamento único.">Quero este<span class="sr">: Até 5 páginas</span></a>
-          <ul class="lista"><li>Domínio incluído no primeiro ano</li><li>Adaptado a celular e computador</li><li>Publicação incluída</li></ul>
+          <a class="btn" href="#contato" data-pedido="Plano Órbita (site de até 5 páginas): R$&nbsp;1.290, pagamento único.">Contratar<span class="sr"> plano Órbita</span></a>
         </li>
         <li class="plano">
-          <h3>Até 10 páginas</h3>
-          <p class="para">Para clínicas e empresas com uma página para cada serviço.</p>
-          <p class="preco"><small>R$</small><span class="valor">2.090</span></p>
+          <h3>Escala</h3>
+          <p class="tam">Site de até 10 páginas</p>
+          <p class="para">Uma página para cada serviço ou especialidade.</p>
+          <p class="preco"><small>R$</small>2.090</p>
           <p class="per">pagamento único</p>
-          <a class="btn" href="#contato" data-pedido="Quero um site de até 10 páginas: R$&nbsp;2.090, pagamento único.">Quero este<span class="sr">: Até 10 páginas</span></a>
-          <ul class="lista"><li>Domínio incluído no primeiro ano</li><li>Adaptado a celular e computador</li><li>Publicação incluída</li></ul>
+          <a class="btn" href="#contato" data-pedido="Plano Escala (site de até 10 páginas): R$&nbsp;2.090, pagamento único.">Contratar<span class="sr"> plano Escala</span></a>
         </li>
       </ul>
-      <p class="obs">A hospedagem é à parte, a partir de R$&nbsp;50 por mês. <button class="link" type="button" data-aba="aba-host">Ver hospedagem</button></p>
+      <ul class="comum" aria-label="Incluído em todos os planos"><li>Domínio no primeiro ano</li><li>Versão para celular e computador</li><li>Publicação do site</li></ul>
       <div class="medida">
-        <div><h3>Projetos sob medida</h3><p>Aqui o valor depende do tamanho. Conversamos primeiro e enviamos uma proposta por escrito.</p></div>
-        <ul>
-          <li><div><b>Loja virtual</b><p>Catálogo, pagamento e frete.</p></div><a class="btn contorno" href="#contato" data-pedido="Quero orçamento de uma loja virtual.">Pedir orçamento<span class="sr">: Loja virtual</span></a></li>
-          <li><div><b>Aplicativo</b><p>Feito para a rotina da sua empresa.</p></div><a class="btn contorno" href="#contato" data-pedido="Quero orçamento de um aplicativo.">Pedir orçamento<span class="sr">: Aplicativo</span></a></li>
-          <li><div><b>Site com mais de 10 páginas</b><p>O domínio também vem incluído no primeiro ano.</p></div><a class="btn contorno" href="#contato" data-pedido="Quero orçamento de um site com mais de 10 páginas.">Pedir orçamento<span class="sr">: Site com mais de 10 páginas</span></a></li>
-        </ul>
+        <div><h3>Loja virtual, aplicativo ou site maior</h3><p>Projetos com integrações, vendas on-line ou mais de 10 páginas recebem proposta por escrito.</p></div>
+        <a class="btn contorno" href="#contato" data-pedido="Solicito orçamento para um projeto sob medida.">Solicitar orçamento<span class="sr"> de projeto sob medida</span></a>
       </div>
     </div>
     <div role="tabpanel" id="p-host" aria-labelledby="aba-host" hidden>
-      <ul class="cartoes tres" style="--n:3">
-        <li class="plano" data-base="0">
-          <h3><span class="nb">E-mail</span></h3>
-          <p class="para">Para usar o nome da empresa depois do @, mesmo sem ter site.</p>
-          <p class="preco"><small>R$</small><span class="valor">39</span></p>
-          <p class="per">por mês</p>
-          <fieldset class="contas"><legend>Contas de <span class="nb">e-mail</span></legend><div><label><input type="radio" name="ce" id="ce-3" value="3" checked><span>3</span></label><label><input type="radio" name="ce" id="ce-5" value="5"><span>5</span></label><label><input type="radio" name="ce" id="ce-10" value="10"><span>10</span></label></div></fieldset>
-          <a class="btn" href="#contato" data-pedido="">Quero este<span class="sr">: E-mail</span></a>
-          <ul class="lista"><li><span class="n">3</span> contas de <span class="nb">e-mail</span>, com 3 GB cada</li><li>Primeira resposta em até 4 horas úteis</li><li>Sem domínio? Registramos por R$&nbsp;40 ao ano</li></ul>
-        </li>
-        <li class="plano rec escuro" data-base="1">
-          <h3>Site e <span class="nb">e-mail</span></h3><span class="selo">Recomendado</span>
-          <p class="para">Para ter tudo no mesmo lugar e resolver com uma pessoa só.</p>
-          <p class="preco"><small>R$</small><span class="valor">89</span></p>
-          <p class="per">por mês</p>
-          <fieldset class="contas"><legend>Contas de <span class="nb">e-mail</span></legend><div><label><input type="radio" name="cs" id="cs-3" value="3" checked><span>3</span></label><label><input type="radio" name="cs" id="cs-5" value="5"><span>5</span></label><label><input type="radio" name="cs" id="cs-10" value="10"><span>10</span></label></div></fieldset>
-          <a class="btn" href="#contato" data-pedido="">Quero este<span class="sr">: Site e e-mail</span></a>
-          <ul class="lista"><li>Hospedagem de site simples</li><li><span class="n">3</span> contas de <span class="nb">e-mail</span>, com 3 GB cada</li><li>30 minutos de ajustes por mês</li><li>Primeira resposta em até 4 horas úteis</li></ul>
-        </li>
-        <li class="plano">
-          <h3>Site</h3>
-          <p class="para">Para quem já tem um site pronto e só precisa manter no ar.</p>
-          <p class="preco"><small>R$</small><span class="valor">50</span></p>
-          <p class="per">por mês</p>
-          <p class="contas vazio">Se também precisa de <span class="nb">e-mail</span>, escolha o plano Site e <span class="nb">e-mail</span>.</p>
-          <a class="btn" href="#contato" data-pedido="Quero o plano Site: R$&nbsp;50 por mês.">Quero este<span class="sr">: Site</span></a>
-          <ul class="lista"><li>Hospedagem de site simples</li><li>30 minutos de ajustes por mês</li><li>Primeira resposta em até 4 horas úteis</li></ul>
-        </li>
-      </ul>
-      <p class="obs">Ainda não tem site? <button class="link" type="button" data-aba="aba-criar">Ver criação de site</button></p>
-      <div class="medida">
-        <div><h3>Projetos sob medida</h3><p>Aqui o valor depende do tamanho. Conversamos primeiro e enviamos uma proposta por escrito.</p></div>
-        <ul>
-          <li><div><b>Hospedagem de loja ou aplicação web</b><p>Usa mais o servidor, por isso o valor varia.</p></div><a class="btn contorno" href="#contato" data-pedido="Quero orçamento para hospedar uma loja ou aplicação web.">Pedir orçamento<span class="sr">: Hospedagem de loja ou aplicação web</span></a></li>
-          <li><div><b>Mais de 10 contas de e-mail</b><p>Para equipes maiores.</p></div><a class="btn contorno" href="#contato" data-pedido="Quero orçamento para mais de 10 contas de e-mail.">Pedir orçamento<span class="sr">: Mais de 10 contas de e-mail</span></a></li>
-          <li><div><b>Trazer um site que já existe</b><p>Pagamento único, à parte da mensalidade.</p></div><a class="btn contorno" href="#contato" data-pedido="Quero orçamento para trazer meu site atual, em pagamento único.">Pedir orçamento<span class="sr">: Trazer um site que já existe</span></a></li>
-        </ul>
+      <div class="monta">
+        <form id="monta" aria-label="Montar hospedagem" autocomplete="off">
+          <fieldset><legend>O que você precisa hospedar?</legend>
+            <div class="marcas">
+            <label><input type="checkbox" id="h-site" name="h-site"><span><em><b>Site</b><small>Institucional, de até 10 páginas</small></em><i aria-hidden="true"></i></span></label>
+            <label><input type="checkbox" id="h-email" name="h-email"><span><em><b>E-mail</b><small>Contas com o domínio da empresa</small></em><i aria-hidden="true"></i></span></label>
+          <div class="fold" id="f-contas"><div>
+            <fieldset class="contas"><legend>Contas de <span class="nb">e-mail</span>, com 3 GB cada</legend>
+              <div><label><input type="radio" name="contas" id="c-3" value="3" checked><span>3</span></label><label><input type="radio" name="contas" id="c-5" value="5"><span>5</span></label><label><input type="radio" name="contas" id="c-10" value="10"><span>10</span></label><label><input type="radio" name="contas" id="c-mais" value="11" aria-label="Mais de 10"><span aria-hidden="true">10+</span></label></div>
+            </fieldset>
+          </div></div>
+            <label><input type="checkbox" id="h-migra" name="h-migra"><span><em><b>Migração</b><small>Transferência de site ou <span class="nb">e-mail</span> de outro provedor</small></em><i aria-hidden="true"></i></span></label>
+            </div>
+          </fieldset>
+        </form>
+        <div class="total escuro">
+          <h3 id="t-host">Sua hospedagem</h3>
+          <p class="preco" id="preco-host" hidden><small>R$</small><span id="v-host">0</span></p>
+          <p class="per" id="per-host" hidden>por mês</p>
+          <p class="preco orc" id="orc-host" hidden>Sob orçamento</p>
+          <ul id="itens-host"></ul>
+          <p class="nota" id="nota-host">Selecione os serviços para ver o valor mensal.</p>
+          <div class="vao"></div>
+          <a class="btn" id="levar" href="#contato" data-pedido="" hidden>Contratar<span class="sr"> hospedagem</span></a>
+        </div>
       </div>
+      <div class="medida">
+        <div><h3>Loja virtual ou sistema web</h3><p>A hospedagem é calculada conforme o consumo do servidor.</p></div>
+        <a class="btn contorno" href="#contato" data-pedido="Solicito orçamento de hospedagem para loja virtual ou sistema web.">Solicitar orçamento<span class="sr"> de hospedagem para loja ou sistema</span></a>
+      </div>
+    </div>
     </div>
     <p class="sr" id="plano-status" role="status"></p>
   </div>
@@ -217,7 +204,7 @@
 
 <section class="depo escuro" id="depoimentos" aria-labelledby="h-depo" tabindex="-1">
   <div class="wrap">
-    <h2 id="h-depo">O que dizem nossos clientes</h2>
+    <h2 id="h-depo">Depoimentos</h2>
     <p class="aviso">Textos de exemplo para o protótipo. Entram depoimentos reais antes da publicação.</p>
   </div>
   <div class="wrap palco">
@@ -237,12 +224,12 @@
   <div class="wrap faq-grid">
     <h2 id="h-faq">Perguntas frequentes</h2>
     <div class="acc" id="acc">
-      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r1" id="q1">Já tenho Instagram. Preciso de site?<i aria-hidden="true"></i></button></h3><div class="fold" id="r1" role="region" aria-labelledby="q1"><div><p>O Instagram fala com quem já segue você. O site ajuda quem está procurando o seu serviço no Google e ainda não conhece a empresa.</p></div></div></div>
-      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r2" id="q2">Meu Gmail funciona. Por que trocar?<i aria-hidden="true"></i></button></h3><div class="fold" id="r2" role="region" aria-labelledby="q2"><div><p>Funciona, mas a conta pode sair junto com o funcionário que a criou. No domínio próprio, todas as caixas são da empresa, e você decide quem acessa.</p></div></div></div>
-      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r6" id="q6">Já tenho site. Posso só trocar de hospedagem?<i aria-hidden="true"></i></button></h3><div class="fold" id="r6" role="region" aria-labelledby="q6"><div><p>Pode. Trazemos o site e os e-mails para a nossa hospedagem e combinamos com você o horário da troca. A migração é orçada à parte, conforme o tamanho.</p></div></div></div>
-      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r3" id="q3">O domínio está incluído?<i aria-hidden="true"></i></button></h3><div class="fold" id="r3" role="region" aria-labelledby="q3"><div><p>Em todo site novo, sim. Registramos o domínio em nome da sua empresa, e o primeiro ano já está no valor. Se você já tem site, continua com o domínio que usa hoje, e nós só o ligamos à nova hospedagem. Se quer só o e-mail e ainda não tem domínio, registramos por R$&nbsp;40 ao ano.</p></div></div></div>
-      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r4" id="q4">Tem fidelidade?<i aria-hidden="true"></i></button></h3><div class="fold" id="r4" role="region" aria-labelledby="q4"><div><p>Não. Para sair, avise com 30 dias. O domínio e os seus dados continuam sendo seus.</p></div></div></div>
-      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r5" id="q5">Por que loja e aplicativo não têm preço aqui?<i aria-hidden="true"></i></button></h3><div class="fold" id="r5" role="region" aria-labelledby="q5"><div><p>Porque o trabalho depende de integrações, quantidade de produtos e regras do seu negócio. A hospedagem também varia, já que o consumo do servidor é maior. Conversamos primeiro e enviamos uma proposta por escrito.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r1" id="q1">Minha empresa já tem Instagram. Ainda preciso de um site?<i aria-hidden="true"></i></button></h3><div class="fold" id="r1" role="region" aria-labelledby="q1"><div><p>O Instagram alcança quem já segue o perfil. O site aparece para quem pesquisa o serviço no Google e concentra endereço, horários e formas de contato em um canal que pertence à empresa.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r2" id="q2">Qual é a vantagem em relação ao Gmail gratuito?<i aria-hidden="true"></i></button></h3><div class="fold" id="r2" role="region" aria-labelledby="q2"><div><p>As contas pertencem à empresa. Quando alguém sai da equipe, você redefine o acesso e mantém o histórico de mensagens. O endereço também identifica a empresa em propostas e orçamentos.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r6" id="q6">Já tenho um site. É possível contratar só a hospedagem?<i aria-hidden="true"></i></button></h3><div class="fold" id="r6" role="region" aria-labelledby="q6"><div><p>Sim. Fazemos a transferência do site e dos e-mails em horário combinado com você. A migração é um pagamento único, orçado conforme o tamanho.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r3" id="q3">O registro do domínio está incluído?<i aria-hidden="true"></i></button></h3><div class="fold" id="r3" role="region" aria-labelledby="q3"><div><p>Nos planos de desenvolvimento, sim, durante o primeiro ano e em nome da sua empresa. Se você já tem um domínio, ele continua o mesmo. Para contratar só o e-mail com um domínio novo, o registro custa R$&nbsp;40 por ano.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r4" id="q4">Existe fidelidade?<i aria-hidden="true"></i></button></h3><div class="fold" id="r4" role="region" aria-labelledby="q4"><div><p>Não. O cancelamento é feito com aviso de 30 dias, e o domínio e os dados continuam com você.</p></div></div></div>
+      <div class="q"><h3><button type="button" aria-expanded="false" aria-controls="r5" id="q5">Por que loja virtual e aplicativo dependem de orçamento?<i aria-hidden="true"></i></button></h3><div class="fold" id="r5" role="region" aria-labelledby="q5"><div><p>O custo varia com a quantidade de produtos, as integrações e as regras de cada negócio. Depois da reunião inicial, você recebe uma proposta por escrito com valor e prazo.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -251,12 +238,12 @@
   <canvas aria-hidden="true"></canvas>
   <div class="wrap contato-grid">
     <div>
-      <h2 id="h-contato">Conte o que a sua empresa precisa</h2>
-      <p class="lead">A primeira resposta chega em até 4 horas úteis.</p>
+      <h2 id="h-contato">Solicite um orçamento</h2>
+      <p class="lead">Informe o que a sua empresa precisa. Respondemos em até 4 horas úteis.</p>
       <dl>
         <div><dt>WhatsApp</dt><dd>(44) 0000-0000</dd></div>
         <div><dt>E-mail</dt><dd><a href="mailto:contato@astrobit.com.br">contato@astrobit.com.br</a></dd></div>
-        <div><dt>Onde</dt><dd>Maringá, Paraná</dd></div>
+        <div><dt>Cidade</dt><dd>Maringá, Paraná</dd></div>
       </dl>
     </div>
     <form id="form" novalidate aria-label="Contato">
@@ -264,7 +251,7 @@
       <div class="f"><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required aria-describedby="e-nome"><p class="err" id="e-nome"></p></div>
       <div class="f"><label for="empresa">Empresa</label><input id="empresa" name="empresa" autocomplete="organization" required aria-describedby="e-empresa"><p class="err" id="e-empresa"></p></div>
       <div class="f"><label for="retorno">WhatsApp ou e-mail</label><input id="retorno" name="retorno" required aria-describedby="e-retorno"><p class="err" id="e-retorno"></p></div>
-      <div class="f"><label for="mensagem">O que você precisa?</label><textarea id="mensagem" name="mensagem" rows="4" required aria-describedby="e-mensagem"></textarea><p class="err" id="e-mensagem"></p></div>
+      <div class="f"><label for="mensagem">Descrição do projeto</label><textarea id="mensagem" name="mensagem" rows="4" required aria-describedby="e-mensagem"></textarea><p class="err" id="e-mensagem"></p></div>
       <button class="btn" type="submit">Enviar por e-mail</button>
       <div class="pronto" id="pronto" tabindex="-1" hidden>
         <h3>Falta só confirmar no seu e-mail</h3>
@@ -277,16 +264,12 @@
 </section>
 </main>
 
+<button class="tema" id="tema" type="button" aria-pressed="false" aria-label="Modo noturno" title="Modo noturno"><svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/></svg><svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M4.900 4.900l1.800 1.800M17.300 17.300l1.800 1.800M4.900 19.100l1.800-1.800M17.300 6.700l1.800-1.800"/></svg></button>
 <footer class="escuro">
   <div class="wrap">
     <p class="marca" aria-hidden="true">astro<sup>bit</sup></p>
     <p>Astrobit, agência digital em Maringá.</p>
     <a href="#inicio">Voltar ao início</a>
-    <fieldset class="aparencia"><legend>Aparência</legend>
-      <label><input type="radio" name="aparencia" id="ap-auto" value="" checked>Automática</label>
-      <label><input type="radio" name="aparencia" id="ap-claro" value="light">Clara</label>
-      <label><input type="radio" name="aparencia" id="ap-escuro" value="dark">Escura</label>
-    </fieldset>
   </div>
 </footer>
 <script src="scripts/utilitarios.js"></script>
@@ -294,6 +277,7 @@
 <script src="scripts/navegacao.js"></script>
 <script src="scripts/dominio.js"></script>
 <script src="scripts/planos.js"></script>
+<script src="scripts/deslizador.js"></script>
 <script src="scripts/depoimentos.js"></script>
 <script src="scripts/duvidas.js"></script>
 <script src="scripts/contato.js"></script>

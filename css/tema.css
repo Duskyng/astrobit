@@ -1,11 +1,11 @@
-/* Proporção: 60% claro (--bg, --card) / 30% roxos escuros (--roxo, --tinta) / 10% magenta e verde.
-   Magenta = ação sobre fundo claro. Verde = ação ou confirmação sobre fundo escuro.
-   Verde nunca é texto sobre claro (WCAG 1,8); magenta nunca é texto sobre escuro (3,9). */
+/* Principais: rosa #FA458B e amarelo #F1FD75. Proporção: 60% claro / 30% roxos escuros / 10% rosa e amarelo.
+   Rosa = campos de cor, marcadores e indicador ativo; como texto sobre claro usar --realce (rosa fechado, WCAG 5,8).
+   Amarelo = ação sobre fundo escuro; nunca sobre claro (WCAG 1,0). Branco sobre #FA458B não passa (3,3). */
 :root{color-scheme:light;
---mag:#C300D1;--verde:#5BD100;--tinta:#0E0B14;--roxo:#231833;--claro:#F2F5F0;
---bg:#F2F5F0;--fg:#0E0B14;--card:#fff;--suave:#544A63;--apagado:#6F657E;--fio:#D5D5DA;--borda:#7D738B;--realce:#C300D1;--anel:#0E0B14;--moldura:#231833;--faixa:#231833;
+--rosa:#FA458B;--amarelo:#F1FD75;--tinta:#0E0B14;--roxo:#231833;--claro:#F8F4F6;
+--bg:#F8F4F6;--fg:#0E0B14;--card:#fff;--suave:#544A63;--apagado:#6F657E;--fio:#E0D8DF;--borda:#7D738B;--realce:#B8155A;--anel:#0E0B14;--faixa:#231833;--acao:#231833;--acao-t:#fff;--acao-h:#B8155A;
 --disp:"Wix Madefor Display",system-ui,sans-serif;--txt:"Wix Madefor Text",system-ui,sans-serif;--marca:"Anybody","Arial Black",sans-serif;
---gut:clamp(20px,5vw,72px);--sec:clamp(72px,9vw,136px);--ease:cubic-bezier(.2,.8,.2,1)}
+--gut:clamp(20px,5vw,72px);--sec:clamp(44px,5.4vw,92px);--ease:cubic-bezier(.2,.8,.2,1)}
 /* noturno: segue o aparelho; data-theme no <html> força um dos dois. Manter os dois blocos iguais. */
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0E0B14;--fg:#F2F5F0;--card:#231833;--suave:#D9D3E1;--apagado:#9288A0;--fio:#3B2F4D;--borda:#8C8199;--realce:#5BD100;--anel:#F2F5F0;--moldura:#5BD100;--faixa:#0E0B14}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0E0B14;--fg:#F2F5F0;--card:#231833;--suave:#D9D3E1;--apagado:#9288A0;--fio:#3B2F4D;--borda:#8C8199;--realce:#5BD100;--anel:#F2F5F0;--moldura:#5BD100;--faixa:#0E0B14}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0E0B14;--fg:#F8F4F6;--card:#231833;--suave:#D9D3E1;--apagado:#A79DB4;--fio:#3B2F4D;--borda:#8C8199;--realce:#F1FD75;--anel:#F8F4F6;--faixa:#0E0B14;--acao:#F1FD75;--acao-t:#0E0B14;--acao-h:#fff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0E0B14;--fg:#F8F4F6;--card:#231833;--suave:#D9D3E1;--apagado:#A79DB4;--fio:#3B2F4D;--borda:#8C8199;--realce:#F1FD75;--anel:#F8F4F6;--faixa:#0E0B14;--acao:#F1FD75;--acao-t:#0E0B14;--acao-h:#fff}

@@ -4,26 +4,27 @@ html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100
 body{margin:0;background:var(--bg);color:var(--fg);font:400 clamp(1.0625rem,.15vw + 1rem,1.25rem)/1.6 var(--txt);overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,blockquote,fieldset,pre{margin:0;padding:0;border:0}
 ul,ol{list-style:none}
-.wrap{width:min(100% - 2*var(--gut),80rem);margin-inline:auto;position:relative}
+/* 70% da largura a partir de 1280 px; abaixo disso, só as margens laterais */
+.wrap{width:min(100% - 2*var(--gut),max(70vw,56rem),84rem);margin-inline:auto;position:relative}
 section{position:relative;padding-block:var(--sec)}
 section:focus,main:focus{outline:0}
 h1,h2,h3{font-family:var(--disp);text-wrap:balance}
-h2{font-size:clamp(1.9rem,1.3rem + 2vw,3rem);font-weight:600;line-height:1.14;letter-spacing:-.02em}
+h2{font-size:clamp(1.75rem,1.25rem + 1.5vw,2.6rem);font-weight:600;line-height:1.14;letter-spacing:-.02em}
 h3{font-size:1.25rem;font-weight:700;line-height:1.3}
-.sub{margin-top:1em;color:var(--suave);max-width:52ch;text-wrap:pretty}
+.sub{margin-top:.8em;color:var(--suave);max-width:52ch;text-wrap:pretty}
 .nb{white-space:nowrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip{position:fixed;left:12px;top:-90px;z-index:99;background:var(--tinta);color:#fff;padding:14px 20px;border-radius:12px}
 .skip:focus{top:12px}
 :focus-visible{outline:3px solid var(--anel);outline-offset:3px;border-radius:6px}
 a{color:inherit;text-underline-offset:.2em}button{font:inherit;color:inherit;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border:2px solid transparent;border-radius:12px;background:var(--mag);color:#fff;font:600 1.0625rem/1.25 var(--txt);text-align:center;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
-.btn:hover{background:#A300AF}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:2px solid transparent;border-radius:999px;background:var(--acao);color:var(--acao-t);font:600 1.0625rem/1.25 var(--txt);text-align:center;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:var(--acao-h)}.btn:focus-visible{border-radius:999px}
 .btn.contorno{background:none;color:var(--fg);border-color:var(--borda)}
 .btn.contorno:hover{border-color:var(--fg)}
 .escuro{color:#fff;--anel:#fff}
-.escuro .btn{background:var(--verde);color:var(--tinta)}
-.escuro .btn:hover{background:#74E31D}
+.escuro .btn{background:var(--amarelo);color:var(--tinta)}
+.escuro .btn:hover{background:#fff}
 .escuro .btn.contorno{background:none;color:#fff;border-color:#fff}
 .escuro .btn.contorno:hover{background:#fff;color:var(--tinta)}
 /* abre e fecha com altura animada */

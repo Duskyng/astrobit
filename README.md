@@ -17,8 +17,8 @@ A ordem dos arquivos em `index.html` importa: `tema.css` e `base.css` vêm prime
 
 | O quê | Onde |
 |---|---|
-| Preços da hospedagem | início de `scripts/planos.js` e cartões em `index.html` |
-| Preços de criação e do domínio | `index.html` (valor do cartão e `data-pedido`) |
+| Preços da hospedagem | início de `scripts/planos.js` e perguntas frequentes em `index.html` |
+| Preços de criação e do domínio | `index.html` (cartão e `data-pedido`); o domínio também em `scripts/planos.js` |
 | Cores | `css/tema.css` |
 | E-mail de contato | `index.html` e `scripts/contato.js` |
 | Textos, telefone e depoimentos | `index.html` |

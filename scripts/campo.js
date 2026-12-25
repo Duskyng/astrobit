@@ -1,12 +1,13 @@
 {
 /* ---------- campo de cor em faixas: assenta em poucos segundos e para (WCAG 2.2.2 dispensa botão) ---------- */
 const DURA=4200,W=256,H=144;
-/* x, y, raio, opacidade, paradas do degradê [posição, cor]. Anel escuro em volta de um brilho magenta. */
-const M='#C300D1',R='#231833',T='#0E0B14';
+/* x, y, raio, opacidade, paradas do degradê [posição, cor]. Anel escuro em volta de um brilho rosa. */
+const R='#231833',T='#0E0B14';
 const manchas=[
   [.30,.55,.75,.55,[[0,T],[1,T+'00']]],
-  [.86,.30,.66,1,[[0,'#8E0A9E'],[.30,'#AE05BC'],[.46,'#6A0F7C'],[.60,T],[.74,R],[.86,'#7A0C8A'],[1,R+'00']]],
-  [-.04,1.05,.46,.95,[[0,M],[.45,'#8E0A9E'],[1,R+'00']]]];
+  [.86,.34,.66,1,[[0,'#7E2652'],[.28,'#B02E67'],[.46,'#6E2450'],[.60,T],[.74,R],[.86,'#8C2A59'],[1,R+'00']]],
+  [-.06,1.10,.44,.95,[[0,'#FA458B'],[.42,'#A52A63'],[1,R+'00']]],
+  [.88,1.17,.36,1,[[0,'#F1FD75'],[.40,'#F9A07F'],[.66,'#FA458B'],[1,'#8C2A5900']]]];
 for(const el of $$('.campo')){
   const tela=el.querySelector('canvas'),c=tela.getContext('2d'),of=document.createElement('canvas'),o=of.getContext('2d');of.width=W;of.height=H;
   const pinta=k=>{ // k: 0 = desalinhado, 1 = assentado

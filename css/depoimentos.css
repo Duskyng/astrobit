@@ -2,18 +2,18 @@
 .depo{background:var(--faixa)}
 .aviso{margin-top:12px;color:#D9D3E1}
 /* setas em coluna, coladas à direita dos cartões */
-.palco{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(10px,1.6vw,24px);align-items:center;margin-top:clamp(28px,3vw,44px)}
+.palco{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(10px,1.6vw,24px);align-items:center;margin-top:clamp(20px,2vw,30px)}
 .arrows{display:grid;gap:10px}
-.arrows button{width:52px;height:52px;border:0;border-radius:12px;background:var(--mag);display:grid;place-items:center;transition:background .2s}
-.arrows button:hover{background:#A300AF}
+.arrows button{width:52px;height:52px;border:0;border-radius:50%;background:var(--rosa);display:grid;place-items:center;transition:background .2s}
+.arrows button:hover{background:#fff}
 .arrows [aria-disabled=true]{opacity:.45;cursor:default}
-.arrows img{display:block;width:22px;height:22px}
-.rail{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;--n:3;--g:18px}
+.arrows img{filter:invert(1);display:block;width:22px;height:22px}
+.rail{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px;--n:2;--g:18px}
 .rail::-webkit-scrollbar{display:none}
 .rail:focus-visible{border-radius:20px}
 .rail ul{display:flex;gap:var(--g)}
-.rail li{scroll-snap-align:start;flex:0 0 calc((100% - (var(--n) - 1)*var(--g))/var(--n));min-height:240px;padding:clamp(22px,2.2vw,32px);border-radius:20px;background:var(--card);color:var(--fg);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.rail li{scroll-snap-align:start;flex:0 0 calc((100% - (var(--n) - 1)*var(--g))/var(--n));min-height:190px;padding:clamp(22px,2.2vw,32px);border-radius:20px;background:var(--card);color:var(--fg);display:flex;flex-direction:column;justify-content:space-between;gap:28px}
 blockquote{font:500 1.25rem/1.5 var(--disp);text-wrap:pretty}
 .rail li p{color:var(--suave)}.rail b{display:block;color:var(--fg)}
-@media(max-width:1100px){.rail{--n:2}}@media(max-width:760px){.rail{--n:1}.rail li{min-height:210px}}
-@media(max-width:480px){.arrows button{width:46px;height:56px}}
+@media(min-width:1800px){.rail{--n:3}}@media(max-width:760px){.rail{--n:1}.rail li{min-height:180px}}
+@media(max-width:480px){.arrows button{width:46px;height:46px}}

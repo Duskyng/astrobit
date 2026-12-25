@@ -13,7 +13,7 @@ $('#busca').addEventListener('submit',async e=>{
   e.preventDefault();
   const v=limpa(campo.value),p=v.split('.'),nome=p[0],erro=$('#dominio-erro'),st=$('#dominio-status');
   const ok=/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])$/.test(nome)&&p.every(Boolean);
-  erro.textContent=ok?'':'Digite um nome com pelo menos 2 letras ou números, como exemplo.';
+  erro.textContent=ok?'':'Digite pelo menos 2 letras ou números.';
   campo.setAttribute('aria-invalid',!ok); if(!ok){lista.hidden=true;$('#busca').classList.remove('temres');campo.focus();return}
   const alvo=p.length>1?v:nome+'.com.br', doms=[...new Set([alvo,nome+'.com.br',nome+'.com'])], b=e.submitter||$('#busca button'),n=++vez;
   $('#eco').textContent=alvo;

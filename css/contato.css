@@ -1,16 +1,17 @@
 /* contato */
-.contato-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(36px,6vw,104px);align-items:start}
+.contato-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(36px,6vw,104px);align-items:start}
 .contato .lead{margin-top:1em;font-size:1.15em;max-width:38ch}
-dl{margin-top:clamp(28px,4vw,52px);display:grid;gap:18px}
+dl{margin-top:clamp(22px,2.4vw,36px);display:grid;gap:14px}
 dt{font-size:.95em}dd{font:600 1.3rem/1.35 var(--disp);overflow-wrap:anywhere}
-#form{--anel:var(--fg);background:var(--card);color:var(--fg);border-radius:20px;padding:clamp(22px,2.8vw,40px);display:grid;gap:18px}
+#form{--anel:var(--fg);background:var(--card);color:var(--fg);border-radius:20px;padding:clamp(22px,2.8vw,40px);display:grid;gap:14px}
 .req{color:var(--suave);font-size:.95em}
 .f label{display:block;font-weight:600;margin-bottom:6px}
 .f input,.f textarea{width:100%;min-height:52px;padding:12px 14px;border:2px solid var(--borda);border-radius:12px;background:var(--card);color:var(--fg);font:400 1.0625rem/1.5 var(--txt)}
 .f textarea{resize:vertical;display:block}
 .f [aria-invalid=true]{border-color:var(--realce);box-shadow:inset 0 0 0 1px var(--realce)}
-#form .btn{background:var(--mag);color:#fff}#form .btn:hover{background:#A300AF}
+#form .btn{background:var(--acao);color:var(--acao-t)}#form .btn:hover{background:var(--acao-h)}
 .pronto{border-top:1px solid var(--fio);padding-top:20px}
 .pronto p{margin:.5em 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 1rem/1.5 var(--txt);background:var(--bg);border-radius:12px;padding:16px;margin-bottom:14px}
 #copiado{margin-left:14px;font-weight:600}
+@media(min-width:1000px){#form{grid-template-columns:1fr 1fr}#form>:not(.f:nth-of-type(1),.f:nth-of-type(2)){grid-column:1/-1}}
 @media(max-width:860px){.contato-grid{grid-template-columns:1fr}}
