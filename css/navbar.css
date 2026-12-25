@@ -2,7 +2,7 @@
 .nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--fio);transition:background .3s,border-color .3s,color .3s}
 /* no início da página, sem fundo sobre o topo */
 .nav.topo:not(:has(#links.open)){background:none;border-color:transparent;color:#fff;--anel:#fff;--borda:#fff;--realce:#FA458B}
-.nav-in{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:20px;min-height:72px}
+.nav-in{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:20px;min-height:71px} /* + 1px de borda = 72px, o quanto o topo sobe em hero.css */
 .logo{justify-self:start;display:flex;align-items:center;min-height:48px;font:800 1.45rem/1 var(--marca);text-decoration:none}
 .logo sup,.marca sup{font-size:.56em;line-height:0;vertical-align:.82em;margin-left:.08em;font-stretch:125%}
 #links{justify-self:end}

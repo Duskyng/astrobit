@@ -31,6 +31,6 @@ a{color:inherit;text-underline-offset:.2em}button{font:inherit;color:inherit;cur
 .fold{display:grid;grid-template-rows:0fr;visibility:hidden;opacity:0;transition:grid-template-rows .35s var(--ease),opacity .25s,visibility 0s .35s}
 .fold>div{min-height:0;overflow:hidden}
 .fold.open{grid-template-rows:1fr;visibility:visible;opacity:1;transition:grid-template-rows .35s var(--ease),opacity .3s}
-/* campo de cor em faixas (topo e contato) */
+/* campo de cor contínuo (topo e contato); a sobra de 60px esconde a borda do desfoque */
 .campo{background:var(--roxo);overflow:hidden;isolation:isolate}
-.campo>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.campo>canvas{position:absolute;left:-60px;top:-60px;width:calc(100% + 120px);height:calc(100% + 120px);z-index:-1;filter:blur(22px)}
