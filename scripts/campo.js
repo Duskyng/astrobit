@@ -1,0 +1,27 @@
+{
+/* ---------- campo de cor em faixas: assenta em poucos segundos e para (WCAG 2.2.2 dispensa botão) ---------- */
+const DURA=4200,W=256,H=144;
+/* x, y, raio, opacidade, paradas do degradê [posição, cor]. Anel escuro em volta de um brilho magenta. */
+const M='#C300D1',R='#231833',T='#0E0B14';
+const manchas=[
+  [.30,.55,.75,.55,[[0,T],[1,T+'00']]],
+  [.86,.30,.66,1,[[0,'#8E0A9E'],[.30,'#AE05BC'],[.46,'#6A0F7C'],[.60,T],[.74,R],[.86,'#7A0C8A'],[1,R+'00']]],
+  [-.04,1.05,.46,.95,[[0,M],[.45,'#8E0A9E'],[1,R+'00']]]];
+for(const el of $$('.campo')){
+  const tela=el.querySelector('canvas'),c=tela.getContext('2d'),of=document.createElement('canvas'),o=of.getContext('2d');of.width=W;of.height=H;
+  const pinta=k=>{ // k: 0 = desalinhado, 1 = assentado
+    const w=tela.width,h=tela.height,r=1-(1-k)**3;
+    o.globalAlpha=1;o.fillStyle='#231833';o.fillRect(0,0,W,H);
+    manchas.forEach(([x,y,raio,a,cores],i)=>{
+      const X=(x+(1-r)*.16*Math.sin(i*2.1+1))*W,Y=(y+(1-r)*.2*Math.cos(i*1.7))*H,R=raio*W*(.8+.2*r),g=o.createRadialGradient(X,Y,0,X,Y,R);
+      for(const [p,cor] of cores)g.addColorStop(p,cor);o.globalAlpha=a;o.fillStyle=g;o.fillRect(0,0,W,H)});
+    c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+    const n=9,s=W*.8;
+    for(let i=0;i<n;i++){const desl=(Math.sin(i*2.4)*.5+.5)*W*.2*(.3+.7*(1-r)),y0=Math.round(i*h/n),y1=Math.round((i+1)*h/n);c.drawImage(of,desl,i*H/n,s,H/n,0,y0,w,y1-y0)}
+  };
+  let k=calmo.matches?1:0,ini=0,andando=false;
+  const passo=t=>{ini||=t;k=Math.min(1,(t-ini)/DURA);pinta(k);if(k<1)requestAnimationFrame(passo);else andando=false};
+  new ResizeObserver(()=>{const q=Math.min(1,1100/el.clientWidth);tela.width=Math.max(1,el.clientWidth*q);tela.height=Math.max(1,el.clientHeight*q);if(!andando)pinta(k)}).observe(el);
+  new IntersectionObserver((v,obs)=>{if(!v[0].isIntersecting)return;obs.disconnect();if(!calmo.matches){andando=true;requestAnimationFrame(passo)}},{threshold:.15}).observe(el);
+}
+}

@@ -1,0 +1,21 @@
+/* consulta de domínio */
+.consulta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,6vw,96px);align-items:start}
+.search label{display:block;font-weight:600;margin-bottom:8px}
+.row{display:flex;gap:10px}
+.row input{flex:1;min-height:56px;padding:12px 16px;border:2px solid var(--borda);border-radius:12px;background:var(--card);color:var(--fg);font:400 1.0625rem/1.4 var(--txt)}
+input::placeholder{color:var(--apagado);opacity:1}
+.card input::placeholder{color:var(--suave)}
+.row .btn{min-height:56px;min-width:9.4em}
+#dica-dominio{margin-top:10px;color:var(--suave);font-size:.95em}
+.err:not(:empty){margin-top:8px;font-weight:600}
+.results{margin-top:18px;border-top:1px solid var(--fio)}
+.results li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--fio);overflow-wrap:anywhere}
+.results .nota{border:0;display:block;color:var(--suave);font-size:.95em}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.tag svg{width:24px;height:24px;padding:4px;border-radius:50%;background:var(--roxo);fill:none;stroke:#fff;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.livre .tag svg{background:var(--verde);stroke:var(--tinta)}
+.swap{margin-top:clamp(48px,6vw,88px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--fio);font:600 clamp(1.35rem,1.05rem + 1.2vw,2rem)/1.4 var(--disp);letter-spacing:-.01em;text-wrap:balance}
+.swap s{color:var(--suave);font-weight:500;text-decoration-thickness:2px;text-decoration-color:var(--realce);overflow-wrap:anywhere}
+.swap .new{color:var(--realce);font-weight:700;overflow-wrap:anywhere}
+@media(max-width:860px){.consulta-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.row{flex-direction:column}}

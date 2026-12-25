@@ -1,5 +1,10 @@
 /* rodapé */
-footer{background:var(--tinta);color:#fff;padding:clamp(28px,4vw,60px) 0}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
-footer .big{font:900 clamp(2rem,6vw,6rem)/1 var(--disp);font-stretch:150%;margin-right:auto;white-space:nowrap}
-footer a{min-height:44px;display:inline-flex;align-items:center;font-weight:700}
+footer{background:var(--tinta);padding:36px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}
+.marca{font:800 1.45rem/1 var(--marca)}
+footer>div>a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.aparencia{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-left:auto}
+.aparencia legend{float:left;padding:0;margin-right:18px;line-height:44px}
+.aparencia label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.aparencia input{width:20px;height:20px;margin:0;accent-color:var(--verde)}
+@media(max-width:1100px){.aparencia{margin-left:0;flex-basis:100%}.aparencia legend{float:none}}

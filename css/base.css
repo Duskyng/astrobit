@@ -1,26 +1,35 @@
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:500 clamp(17px,.35vw + 15.5px,21px)/1.55 var(--txt);overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+@media(min-width:2200px){html{font-size:20px}}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 clamp(1.0625rem,.15vw + 1rem,1.25rem)/1.6 var(--txt);overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,blockquote,fieldset,pre{margin:0;padding:0;border:0}
 ul,ol{list-style:none}
-.wrap{width:min(100% - 2*var(--gut),1680px);margin-inline:auto;position:relative}
+.wrap{width:min(100% - 2*var(--gut),80rem);margin-inline:auto;position:relative}
 section{position:relative;padding-block:var(--sec)}
 section:focus,main:focus{outline:0}
-h2{font:900 clamp(2.35rem,7.4vw,8.5rem)/.94 var(--disp);font-stretch:125%;letter-spacing:-.035em;text-wrap:balance}
-h3{font:800 1.4em/1.15 var(--disp);font-stretch:110%}
-.sub{font-size:1.2em;margin-top:1.1em;max-width:44ch}
-.lead{font-size:1.2em;line-height:1.45;max-width:36ch;text-wrap:pretty}
+h1,h2,h3{font-family:var(--disp);text-wrap:balance}
+h2{font-size:clamp(1.9rem,1.3rem + 2vw,3rem);font-weight:600;line-height:1.14;letter-spacing:-.02em}
+h3{font-size:1.25rem;font-weight:700;line-height:1.3}
+.sub{margin-top:1em;color:var(--suave);max-width:52ch;text-wrap:pretty}
+.nb{white-space:nowrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip{position:fixed;left:12px;top:-90px;z-index:99;background:var(--tinta);color:#fff;padding:14px 20px;border-radius:12px}
 .skip:focus{top:12px}
-:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;box-shadow:0 0 0 3px #fff,0 0 0 8px #fff}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:16px;background:var(--verde);color:var(--tinta);font:800 1.05em/1.2 var(--txt);text-decoration:none;transition:border-radius .35s var(--ease),transform .2s}
-.btn:hover{border-radius:30px}.btn:active{transform:scale(.97)}
-.btn.dark{background:var(--botao);color:var(--botao-t)}
-.btn[disabled]{cursor:progress}
-
-/* vidro líquido: tinta escura garante contraste sobre qualquer fundo */
-.glass{color:#fff;background:linear-gradient(160deg,rgba(35,24,51,.74),rgba(14,11,20,.82));
--webkit-backdrop-filter:blur(10px) saturate(1.6);backdrop-filter:blur(10px) saturate(1.6);
-box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 1px 0 0 rgba(255,255,255,.18),inset 0 -1px 0 rgba(255,255,255,.22),inset 0 0 22px rgba(255,255,255,.09),0 14px 40px rgba(14,11,20,.28)}
+:focus-visible{outline:3px solid var(--anel);outline-offset:3px;border-radius:6px}
+a{color:inherit;text-underline-offset:.2em}button{font:inherit;color:inherit;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border:2px solid transparent;border-radius:12px;background:var(--mag);color:#fff;font:600 1.0625rem/1.25 var(--txt);text-align:center;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:#A300AF}
+.btn.contorno{background:none;color:var(--fg);border-color:var(--borda)}
+.btn.contorno:hover{border-color:var(--fg)}
+.escuro{color:#fff;--anel:#fff}
+.escuro .btn{background:var(--verde);color:var(--tinta)}
+.escuro .btn:hover{background:#74E31D}
+.escuro .btn.contorno{background:none;color:#fff;border-color:#fff}
+.escuro .btn.contorno:hover{background:#fff;color:var(--tinta)}
+/* abre e fecha com altura animada */
+.fold{display:grid;grid-template-rows:0fr;visibility:hidden;opacity:0;transition:grid-template-rows .35s var(--ease),opacity .25s,visibility 0s .35s}
+.fold>div{min-height:0;overflow:hidden}
+.fold.open{grid-template-rows:1fr;visibility:visible;opacity:1;transition:grid-template-rows .35s var(--ease),opacity .3s}
+/* campo de cor em faixas (topo e contato) */
+.campo{background:var(--roxo);overflow:hidden;isolation:isolate}
+.campo>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
